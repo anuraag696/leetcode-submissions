@@ -1,6 +1,6 @@
 # 📝 Actors and Directors Who Cooperated At Least Three Times (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/solutions/2645533/my-sql-solution-by-_himanshu_12-rw7o/)
+🔗 [Problem Link](https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
