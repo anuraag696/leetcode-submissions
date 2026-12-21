@@ -1,3 +1,4 @@
 # Write your MySQL query statement below
-SELECT DISTINCT actor_id, director_id FROM ActorDirector
-WHERE actor_id = director_id
+SELECT actor_id, director_id FROM (
+    SELECT actor_id, director_id, COUNT(timestamp) AS cooperated
+)
