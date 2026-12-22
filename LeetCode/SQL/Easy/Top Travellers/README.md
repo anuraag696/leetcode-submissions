@@ -1,6 +1,6 @@
 # 📝 Top Travellers (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/top-travellers/)
+🔗 [Problem Link](https://leetcode.com/problems/top-travellers/solutions/8621809/mysql-solution-by-denplusplus-2bof/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
